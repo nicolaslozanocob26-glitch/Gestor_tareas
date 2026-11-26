@@ -51,7 +51,7 @@ export default function App() {
       <header className="topbar">
         <a className="brand" href="#inicio" aria-label="Inicio de Mis tareas">
           <span className="brand-mark"><Check size={19} strokeWidth={3} /></span>
-          <span>claro<span className="brand-dot">.</span></span>
+          <span>Gestion Tareas<span className="brand-dot">.</span></span>
         </a>
         <span className="top-note"><span className="status-dot" /> Tu espacio, en orden</span>
       </header>
