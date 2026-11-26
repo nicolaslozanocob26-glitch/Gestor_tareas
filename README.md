@@ -36,10 +36,10 @@ Edita `backend/.env` y configura `DB_PASSWORD` con la misma clave de MySQL. Este
 Inicia FastAPI desde `backend`:
 
 ```powershell
-python -m uvicorn app.main:app --reload --port 8000
+python -m uvicorn app.main:app --reload --port 8001
 ```
 
-Consulta la documentación interactiva en <http://127.0.0.1:8000/docs>. `GET /api/tareas` devuelve la lista; `POST /api/tareas` recibe `{"titulo":"Conectar React"}` y responde con estado 201 y el ID guardado. Un título vacío o de más de 80 caracteres se rechaza con 422.
+Consulta la documentación interactiva en <http://127.0.0.1:8001/docs>. `GET /api/tareas` devuelve la lista; `POST /api/tareas` recibe `{"titulo":"Conectar React"}` y responde con estado 201 y el ID guardado. Un título vacío o de más de 80 caracteres se rechaza con 422.
 
 ## 3. Preparar el frontend
 
